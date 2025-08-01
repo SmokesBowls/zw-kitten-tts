@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  ai-empire:
+    build: 
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ai-empire
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../logs:/logs
+      - ../empire_data:/empire_data
+    environment:
+      - EMPIRE_LOG_PATH=/logs/empire.log
+      - PYTHONPATH=/empire
+    restart: unless-stopped

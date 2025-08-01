@@ -1,0 +1,41 @@
+# Exclude parent directory contents
+../*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.venv/
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# Docker
+.docker/
+
+# Empire data
+empire_data/
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Only track AI Empire specific files
+!services/
+!docker/
+!scripts/
+!*.py
+!*.sh
+!*.yml
+!*.yaml
+!*.md
+!requirements*.txt

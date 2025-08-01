@@ -1,0 +1,9 @@
+flask
+requests
+anthropic
+openai
+httpx
+jsonpath-ng
+pydantic
+python-dotenv
+rich

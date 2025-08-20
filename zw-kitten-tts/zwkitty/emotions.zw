@@ -1,0 +1,13 @@
+!zw/emotion.parameters:
+  cosmic_awareness:
+    speed: 0.8
+  determined:
+    speed: 1.1
+  whisper:
+    speed: 0.9
+  urgent:
+    speed: 1.2
+  calm:
+    speed: 0.9
+  neutral:
+    speed: 1.0

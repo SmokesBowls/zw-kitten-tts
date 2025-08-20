@@ -1,0 +1,8 @@
+!zw/tts.config:
+  model_type: KittenTTS
+  patches:
+    - target: kitten.model.generate
+      replacement: FixedKittenTTS_1_Onnx.generate
+      method: monkey_patch
+  default_voice: expr-voice-2-m
+  sample_rate: 24000

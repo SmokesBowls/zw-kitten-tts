@@ -1,0 +1,7 @@
+!zw/character.voices:
+  claude: expr-voice-2-m
+  keen: expr-voice-2-f
+  tran: expr-voice-3-m
+  isla: expr-voice-4-f
+  system: expr-voice-5-m
+  narrator: expr-voice-5-f
